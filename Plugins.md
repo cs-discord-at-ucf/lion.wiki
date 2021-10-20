@@ -43,3 +43,20 @@ Optional Field. If specified, it tests the arguments given to the [validate func
 ### isActive
 
 A feature flag that allows admins to dynamically turn on and off plugins through the [controller plugin](https://github.com/cs-discord-at-ucf/lion/blob/master/src/app/plugins/controller.plugin.ts)
+
+## Default Methods of a plugin
+
+### execute
+
+The main function of your plugin. This serves as the entry point that is called by the [commandHandler](https://github.com/cs-discord-at-ucf/lion/blob/b7ed70745146851867d1c572d779cbf260d48f02/src/app/handlers/command.handler.ts#L113-L157) All other methods should be called from here.
+
+### validate
+
+The purpose of this function is to validate the arguments given for a plugin before [execute]() is called.
+By default, this method returns true if the arguments given match the [commandPattern](). If there is no commandPattern, this always returns true.
+You can override this to make a custom validate function if you see the need for it.
+
+### hasPermission
+
+Checks all of the given properties and compares them to the context the plugin was called in (ie: correct channel, sufficient permissions).
+You should never have to override this function.
