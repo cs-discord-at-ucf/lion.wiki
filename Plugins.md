@@ -38,7 +38,7 @@ Optional Field. If this is specified using one of the channels in the [Constants
 
 ### commandPattern
 
-Optional Field. If specified, it tests the arguments given to [verify](https://github.com/cs-discord-at-ucf/lion/blob/b7ed70745146851867d1c572d779cbf260d48f02/src/common/plugin.ts#L35) function and if they dont match the plugin does not run.
+Optional Field. If specified, it tests the arguments given to the [validate function](https://github.com/cs-discord-at-ucf/lion/blob/b7ed70745146851867d1c572d779cbf260d48f02/src/common/plugin.ts#L35) and if they dont match the plugin does not run.
 
 ### isActive
 
