@@ -52,7 +52,7 @@ The main function of your plugin. This serves as the entry point that is called 
 
 ### validate
 
-The purpose of this function is to validate the arguments given for a plugin before [execute]() is called.
+The purpose of this function is to validate the arguments given for a plugin before [execute](https://github.com/cs-discord-at-ucf/lion/wiki/Plugins#execute) is called.
 By default, this method returns true if the arguments given match the [commandPattern](). If there is no commandPattern, this always returns true.
 You can override this to make a custom validate function if you see the need for it.
 
